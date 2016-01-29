@@ -12,7 +12,6 @@
 
 # 関数リスト
 - instantiateShikaku
-  - 四角形を生成、よってCShikakuに持たせる
+  - 四角形を生成
 - instantiateSankaku
-  - 三角形を生成、よってCSankakuに持たせる
-
+  - 三角形を生成
